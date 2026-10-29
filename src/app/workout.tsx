@@ -4,7 +4,7 @@ import { router, useLocalSearchParams } from 'expo-router'
 import { Pause, Play, SkipBack, SkipForward, Volume2, VolumeX, X } from 'lucide-react-native'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, View } from 'react-native'
+import { AppState, BackHandler, Pressable, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
 import { dialog, toast } from '@/components/feedback'
@@ -236,6 +236,31 @@ export default function WorkoutScreen() {
     if (save) finish(total, movesDone.current + (current.move ? 1 : 0))
     else router.back()
   }
+
+  // Android's back button goes through the same stop-and-save question as the close button
+  const closeRef = useRef(close)
+  useEffect(() => {
+    closeRef.current = close
+  })
+  useEffect(() => {
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
+      void closeRef.current()
+      return true
+    })
+    return () => subscription.remove()
+  }, [])
+
+  // A call or a switch to another app pauses the workout instead of letting it run on unseen
+  useEffect(() => {
+    const subscription = AppState.addEventListener('change', (state) => {
+      if (state === 'active' || pausedRef.current) return
+      pausedLeft.current = Math.max(0, endsAt.current - Date.now())
+      pausedRef.current = true
+      hush()
+      setPaused(true)
+    })
+    return () => subscription.remove()
+  }, [])
 
   if (!routine || !step) {
     return (
