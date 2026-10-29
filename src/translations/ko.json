@@ -503,5 +503,70 @@
       "name": "허벅지 앞 스트레칭",
       "how": "똑바로 서서 한 발을 뒤로 잡아 엉덩이 쪽으로 당겨요. 필요하면 벽을 짚어요."
     }
+  },
+  "badges": {
+    "title": "배지",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "새 배지",
+    "first": {
+      "name": "첫걸음",
+      "hint": "운동 1회 완료"
+    },
+    "streak3": {
+      "name": "불붙었다",
+      "hint": "3일 연속"
+    },
+    "streak7": {
+      "name": "일주일 완주",
+      "hint": "7일 연속"
+    },
+    "streak30": {
+      "name": "멈출 수 없어",
+      "hint": "30일 연속"
+    },
+    "workouts10": {
+      "name": "꾸준함",
+      "hint": "운동 10회"
+    },
+    "workouts50": {
+      "name": "열정",
+      "hint": "운동 50회"
+    },
+    "workouts100": {
+      "name": "백전노장",
+      "hint": "운동 100회"
+    },
+    "minutes100": {
+      "name": "100분",
+      "hint": "100분 운동"
+    },
+    "minutes500": {
+      "name": "500분",
+      "hint": "500분 운동"
+    },
+    "minutes1000": {
+      "name": "1,000분",
+      "hint": "1,000분 운동"
+    },
+    "explorer": {
+      "name": "탐험가",
+      "hint": "모든 운동 해 보기"
+    },
+    "allRounder": {
+      "name": "올라운더",
+      "hint": "전신, 코어, 하체, 상체, 유산소"
+    },
+    "earlyBird": {
+      "name": "아침형",
+      "hint": "오전 7시 전에 운동"
+    },
+    "nightOwl": {
+      "name": "올빼미",
+      "hint": "밤 10시 이후 운동"
+    },
+    "builder": {
+      "name": "설계자",
+      "hint": "나만의 운동 만들기"
+    }
   }
 }

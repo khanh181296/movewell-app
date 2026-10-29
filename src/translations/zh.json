@@ -503,5 +503,70 @@
       "name": "股四头肌拉伸",
       "how": "站直，向后抓住一只脚拉向臀部，需要时扶墙。"
     }
+  },
+  "badges": {
+    "title": "徽章",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "新徽章",
+    "first": {
+      "name": "第一步",
+      "hint": "完成一次训练"
+    },
+    "streak3": {
+      "name": "势头正旺",
+      "hint": "连续 3 天"
+    },
+    "streak7": {
+      "name": "整整一周",
+      "hint": "连续 7 天"
+    },
+    "streak30": {
+      "name": "势不可挡",
+      "hint": "连续 30 天"
+    },
+    "workouts10": {
+      "name": "坚持",
+      "hint": "训练 10 次"
+    },
+    "workouts50": {
+      "name": "投入",
+      "hint": "训练 50 次"
+    },
+    "workouts100": {
+      "name": "百炼成钢",
+      "hint": "训练 100 次"
+    },
+    "minutes100": {
+      "name": "100 分钟",
+      "hint": "运动 100 分钟"
+    },
+    "minutes500": {
+      "name": "500 分钟",
+      "hint": "运动 500 分钟"
+    },
+    "minutes1000": {
+      "name": "1,000 分钟",
+      "hint": "运动 1,000 分钟"
+    },
+    "explorer": {
+      "name": "探索者",
+      "hint": "尝试所有训练"
+    },
+    "allRounder": {
+      "name": "全能选手",
+      "hint": "全身、核心、腿部、上身和有氧"
+    },
+    "earlyBird": {
+      "name": "早起鸟",
+      "hint": "早上 7 点前训练"
+    },
+    "nightOwl": {
+      "name": "夜猫子",
+      "hint": "晚上 10 点后训练"
+    },
+    "builder": {
+      "name": "设计师",
+      "hint": "创建自己的训练"
+    }
   }
 }

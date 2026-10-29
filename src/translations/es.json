@@ -510,5 +510,70 @@
       "name": "Estiramiento de cuádriceps",
       "how": "De pie, sujeta un pie detrás hacia el glúteo. Apóyate en la pared si hace falta."
     }
+  },
+  "badges": {
+    "title": "Insignias",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "Nueva insignia",
+    "first": {
+      "name": "Primer paso",
+      "hint": "Termina un entrenamiento"
+    },
+    "streak3": {
+      "name": "En racha",
+      "hint": "3 días seguidos"
+    },
+    "streak7": {
+      "name": "Semana completa",
+      "hint": "7 días seguidos"
+    },
+    "streak30": {
+      "name": "Imparable",
+      "hint": "30 días seguidos"
+    },
+    "workouts10": {
+      "name": "Constante",
+      "hint": "10 entrenamientos"
+    },
+    "workouts50": {
+      "name": "Comprometido",
+      "hint": "50 entrenamientos"
+    },
+    "workouts100": {
+      "name": "Centurión",
+      "hint": "100 entrenamientos"
+    },
+    "minutes100": {
+      "name": "100 minutos",
+      "hint": "Muévete 100 minutos"
+    },
+    "minutes500": {
+      "name": "500 minutos",
+      "hint": "Muévete 500 minutos"
+    },
+    "minutes1000": {
+      "name": "1.000 minutos",
+      "hint": "Muévete 1.000 minutos"
+    },
+    "explorer": {
+      "name": "Explorador",
+      "hint": "Prueba todos los entrenamientos"
+    },
+    "allRounder": {
+      "name": "Completo",
+      "hint": "Cuerpo entero, abdomen, piernas, tren superior y cardio"
+    },
+    "earlyBird": {
+      "name": "Madrugador",
+      "hint": "Entrena antes de las 7"
+    },
+    "nightOwl": {
+      "name": "Noctámbulo",
+      "hint": "Entrena después de las 22"
+    },
+    "builder": {
+      "name": "Creador",
+      "hint": "Crea tu propio entrenamiento"
+    }
   }
 }

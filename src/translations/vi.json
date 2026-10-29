@@ -504,5 +504,70 @@
       "name": "Giãn đùi trước",
       "how": "Đứng thẳng, cầm một bàn chân kéo về phía mông. Vịn tường nếu cần."
     }
+  },
+  "badges": {
+    "title": "Huy hiệu",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "Huy hiệu mới",
+    "first": {
+      "name": "Bước đầu tiên",
+      "hint": "Hoàn thành một buổi tập"
+    },
+    "streak3": {
+      "name": "Đang hăng",
+      "hint": "3 ngày liên tiếp"
+    },
+    "streak7": {
+      "name": "Trọn tuần",
+      "hint": "7 ngày liên tiếp"
+    },
+    "streak30": {
+      "name": "Không thể cản",
+      "hint": "30 ngày liên tiếp"
+    },
+    "workouts10": {
+      "name": "Chăm chỉ",
+      "hint": "10 buổi tập"
+    },
+    "workouts50": {
+      "name": "Kiên trì",
+      "hint": "50 buổi tập"
+    },
+    "workouts100": {
+      "name": "Bách chiến",
+      "hint": "100 buổi tập"
+    },
+    "minutes100": {
+      "name": "100 phút",
+      "hint": "Vận động 100 phút"
+    },
+    "minutes500": {
+      "name": "500 phút",
+      "hint": "Vận động 500 phút"
+    },
+    "minutes1000": {
+      "name": "1.000 phút",
+      "hint": "Vận động 1.000 phút"
+    },
+    "explorer": {
+      "name": "Nhà khám phá",
+      "hint": "Thử hết các bài tập"
+    },
+    "allRounder": {
+      "name": "Toàn diện",
+      "hint": "Toàn thân, bụng, chân, thân trên và cardio"
+    },
+    "earlyBird": {
+      "name": "Dậy sớm",
+      "hint": "Tập trước 7 giờ sáng"
+    },
+    "nightOwl": {
+      "name": "Cú đêm",
+      "hint": "Tập sau 10 giờ tối"
+    },
+    "builder": {
+      "name": "Nhà thiết kế",
+      "hint": "Tự tạo một bài tập"
+    }
   }
 }

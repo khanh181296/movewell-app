@@ -503,5 +503,70 @@
       "name": "もも前ストレッチ",
       "how": "まっすぐ立ち、片足を後ろでつかんでお尻へ。必要なら壁に手を。"
     }
+  },
+  "badges": {
+    "title": "バッジ",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "新しいバッジ",
+    "first": {
+      "name": "はじめの一歩",
+      "hint": "運動を1回完了"
+    },
+    "streak3": {
+      "name": "絶好調",
+      "hint": "3日連続"
+    },
+    "streak7": {
+      "name": "1週間達成",
+      "hint": "7日連続"
+    },
+    "streak30": {
+      "name": "止まらない",
+      "hint": "30日連続"
+    },
+    "workouts10": {
+      "name": "習慣づくり",
+      "hint": "運動10回"
+    },
+    "workouts50": {
+      "name": "本気モード",
+      "hint": "運動50回"
+    },
+    "workouts100": {
+      "name": "百戦錬磨",
+      "hint": "運動100回"
+    },
+    "minutes100": {
+      "name": "100分",
+      "hint": "100分運動"
+    },
+    "minutes500": {
+      "name": "500分",
+      "hint": "500分運動"
+    },
+    "minutes1000": {
+      "name": "1,000分",
+      "hint": "1,000分運動"
+    },
+    "explorer": {
+      "name": "探検家",
+      "hint": "全メニューに挑戦"
+    },
+    "allRounder": {
+      "name": "オールラウンダー",
+      "hint": "全身・体幹・脚・上半身・有酸素"
+    },
+    "earlyBird": {
+      "name": "早起き",
+      "hint": "朝7時前に運動"
+    },
+    "nightOwl": {
+      "name": "夜ふかし",
+      "hint": "夜10時以降に運動"
+    },
+    "builder": {
+      "name": "クリエイター",
+      "hint": "マイメニューを作る"
+    }
   }
 }

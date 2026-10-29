@@ -17,6 +17,7 @@ import {
   hasSides,
   hush,
   MoveBuddy,
+  newBadges,
   type Pose,
   ProgressRing,
   say,
@@ -391,6 +392,17 @@ function DoneView({ session, onClose }: { session: Session; onClose: () => void 
   const insets = useSafeAreaInsets()
   const sessions = useWorkoutStore((state) => state.sessions)
   const days = streak(sessions)
+  const [unlocked] = useState(() =>
+    newBadges({ sessions, ownRoutines: useWorkoutStore.getState().custom.length }, session),
+  )
+  useEffect(() => {
+    if (!unlocked.length) return
+    const timer = setTimeout(() => {
+      playEffect('badge')
+      void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+    }, 1200)
+    return () => clearTimeout(timer)
+  }, [unlocked])
   return (
     <View
       className="flex-1 items-center justify-center gap-5 bg-background px-6"
@@ -409,6 +421,21 @@ function DoneView({ session, onClose }: { session: Session; onClose: () => void 
         <Tile value={session.moves} label={t('player.moves')} />
         <Tile value={days} label={t('player.streak')} />
       </View>
+      {unlocked.map((badge) => (
+        <View
+          key={badge.id}
+          className="w-full flex-row items-center gap-3 rounded-2xl border-2 border-primary bg-card p-3"
+          testID={`badge-${badge.id}`}
+        >
+          <Text className="text-3xl">{badge.emoji}</Text>
+          <View className="flex-1">
+            <Text variant="caption" tone="primary" className="uppercase">
+              {t('badges.unlocked')}
+            </Text>
+            <Text variant="label">{t(`badges.${badge.id}.name`)}</Text>
+          </View>
+        </View>
+      ))}
       <Text variant="caption" tone="muted" className="text-center">
         {t('player.doneHint')}
       </Text>

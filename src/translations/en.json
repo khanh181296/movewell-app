@@ -510,5 +510,70 @@
       "name": "Quad stretch",
       "how": "Stand tall, hold one foot behind you towards your glutes. Hold a wall if needed."
     }
+  },
+  "badges": {
+    "title": "Badges",
+    "count": "{{count}}/{{total}}",
+    "unlocked": "New badge",
+    "first": {
+      "name": "First step",
+      "hint": "Finish a workout"
+    },
+    "streak3": {
+      "name": "On fire",
+      "hint": "3 days in a row"
+    },
+    "streak7": {
+      "name": "Full week",
+      "hint": "7 days in a row"
+    },
+    "streak30": {
+      "name": "Unstoppable",
+      "hint": "30 days in a row"
+    },
+    "workouts10": {
+      "name": "Regular",
+      "hint": "10 workouts"
+    },
+    "workouts50": {
+      "name": "Committed",
+      "hint": "50 workouts"
+    },
+    "workouts100": {
+      "name": "Centurion",
+      "hint": "100 workouts"
+    },
+    "minutes100": {
+      "name": "100 minutes",
+      "hint": "Move 100 minutes"
+    },
+    "minutes500": {
+      "name": "500 minutes",
+      "hint": "Move 500 minutes"
+    },
+    "minutes1000": {
+      "name": "1,000 minutes",
+      "hint": "Move 1,000 minutes"
+    },
+    "explorer": {
+      "name": "Explorer",
+      "hint": "Try every workout"
+    },
+    "allRounder": {
+      "name": "All-rounder",
+      "hint": "Full body, core, legs, upper and cardio"
+    },
+    "earlyBird": {
+      "name": "Early bird",
+      "hint": "Work out before 7am"
+    },
+    "nightOwl": {
+      "name": "Night owl",
+      "hint": "Work out after 10pm"
+    },
+    "builder": {
+      "name": "Builder",
+      "hint": "Create your own workout"
+    }
   }
 }

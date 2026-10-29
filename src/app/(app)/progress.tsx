@@ -6,7 +6,15 @@ import { Pressable, View } from 'react-native'
 import { dialog } from '@/components/feedback'
 import { CountUp } from '@/components/motion'
 import { Chip, Icon, Screen, SegmentedControl, Text } from '@/components/ui'
-import { dailyMinutes, favourites, streak, totals, useWorkoutStore } from '@/features/workout'
+import {
+  BADGES,
+  dailyMinutes,
+  earnedBadges,
+  favourites,
+  streak,
+  totals,
+  useWorkoutStore,
+} from '@/features/workout'
 import { useToday } from '@/lib/utils'
 
 type Range = '7' | '30'
@@ -21,6 +29,7 @@ export default function ProgressScreen() {
   useToday()
   const sessions = useWorkoutStore((state) => state.sessions)
   const goal = useWorkoutStore((state) => state.weeklyGoal)
+  const ownRoutines = useWorkoutStore((state) => state.custom.length)
   const [range, setRange] = useState<Range>('7')
   const now = new Date()
   const sum = totals(sessions, Number(range), now)
@@ -28,6 +37,7 @@ export default function ProgressScreen() {
   const peak = Math.max(10, ...chart.map((day) => day.minutes))
   const days = streak(sessions, now)
   const top = favourites(sessions)
+  const earned = earnedBadges({ sessions, ownRoutines })
   const recent = [...sessions].reverse().slice(0, 20)
   const dayLabel = new Intl.DateTimeFormat(i18n.language, { day: 'numeric' })
   const when = new Intl.DateTimeFormat(i18n.language, {
@@ -107,6 +117,45 @@ export default function ProgressScreen() {
               </Text>
             </View>
           ))}
+        </View>
+      </View>
+
+      <View className="gap-3">
+        <View className="flex-row items-center justify-between">
+          <Text variant="h3">{t('badges.title')}</Text>
+          <Text variant="label" tone="primary">
+            {t('badges.count', { count: earned.size, total: BADGES.length })}
+          </Text>
+        </View>
+        <View className="flex-row flex-wrap gap-2">
+          {BADGES.map((badge) => {
+            const has = earned.has(badge.id)
+            return (
+              <View
+                key={badge.id}
+                accessible
+                accessibilityLabel={`${t(`badges.${badge.id}.name`)}. ${t(`badges.${badge.id}.hint`)}`}
+                className={
+                  has
+                    ? 'w-[31%] items-center gap-1 rounded-2xl bg-secondary p-3'
+                    : 'w-[31%] items-center gap-1 rounded-2xl border border-dashed border-border p-3'
+                }
+              >
+                <Text className={has ? 'text-3xl' : 'text-3xl opacity-25'}>{badge.emoji}</Text>
+                <Text variant="caption" className="text-center" numberOfLines={2}>
+                  {t(`badges.${badge.id}.name`)}
+                </Text>
+                <Text
+                  variant="caption"
+                  tone="muted"
+                  className="text-center text-[10px]"
+                  numberOfLines={2}
+                >
+                  {t(`badges.${badge.id}.hint`)}
+                </Text>
+              </View>
+            )
+          })}
         </View>
       </View>
 

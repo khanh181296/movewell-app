@@ -1,3 +1,4 @@
+export { type BadgeId, BADGES, bestStreak, earnedBadges, newBadges } from './badges'
 export * from './calc'
 export { hush, say } from './coach'
 export { MoveBuddy, type Pose } from './components/move-buddy'
