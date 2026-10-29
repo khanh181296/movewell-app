@@ -368,6 +368,18 @@
       "name": "Đi bộ tại chỗ",
       "how": "Bước tại chỗ, vung tay nhịp nhàng, tốc độ vừa phải."
     },
+    "stepJacks": {
+      "name": "Dang tay bước ngang",
+      "how": "Bước một chân sang ngang đồng thời giơ tay lên, rồi thu về. Không bật nhảy."
+    },
+    "kneeDrives": {
+      "name": "Nâng gối",
+      "how": "Nâng một gối lên phía ngực đồng thời kéo tay xuống, rồi đổi chân."
+    },
+    "shadowBoxing": {
+      "name": "Đấm bốc tay không",
+      "how": "Nhún nhẹ trên hai chân và tung những cú đấm nhanh về phía trước."
+    },
     "mountainClimbers": {
       "name": "Leo núi",
       "how": "Ở tư thế chống đẩy, lần lượt kéo từng gối về phía ngực."

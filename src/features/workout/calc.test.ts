@@ -60,8 +60,8 @@ describe('buildPlan', () => {
       true,
     )
     expect(steps.filter((step) => step.type === 'work').map((step) => step.exercise)).toEqual([
-      'marchInPlace',
-      'squats',
+      'stepJacks',
+      'shadowBoxing',
     ])
     for (const swap of Object.values(QUIET_SWAP)) expect(quietMove(swap!)).toBe(swap)
   })

@@ -374,6 +374,18 @@
       "name": "Marcha en el sitio",
       "how": "Marcha en el sitio balanceando los brazos a ritmo cómodo."
     },
+    "stepJacks": {
+      "name": "Tijeras sin salto",
+      "how": "Saca un pie al lado mientras subes los brazos y vuelve. Sin saltar."
+    },
+    "kneeDrives": {
+      "name": "Elevación de rodilla",
+      "how": "Sube una rodilla hacia el pecho mientras bajas los brazos y cambia."
+    },
+    "shadowBoxing": {
+      "name": "Boxeo de sombra",
+      "how": "Rebota suave sobre los pies y lanza golpes rápidos al frente."
+    },
     "mountainClimbers": {
       "name": "Escaladores",
       "how": "En plancha alta, lleva las rodillas al pecho de forma alterna."

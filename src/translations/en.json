@@ -374,6 +374,18 @@
       "name": "March in place",
       "how": "March on the spot, swinging your arms, at an easy pace."
     },
+    "stepJacks": {
+      "name": "Step jacks",
+      "how": "Step one foot out to the side as you raise your arms, then step back. No jumping."
+    },
+    "kneeDrives": {
+      "name": "Knee drives",
+      "how": "Lift one knee up towards your chest while pulling your arms down, then switch."
+    },
+    "shadowBoxing": {
+      "name": "Shadow boxing",
+      "how": "Bounce lightly on your feet and throw quick punches straight ahead."
+    },
     "mountainClimbers": {
       "name": "Mountain climbers",
       "how": "From a high plank, drive your knees towards your chest one at a time."

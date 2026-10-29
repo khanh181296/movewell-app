@@ -16,6 +16,9 @@ export const EXERCISES = {
   jumpingJacks: { emoji: '🤸', kind: 'cardio', jumps: true },
   highKnees: { emoji: '🏃', kind: 'cardio', jumps: true },
   marchInPlace: { emoji: '🚶', kind: 'cardio' },
+  stepJacks: { emoji: '🙋', kind: 'cardio' },
+  kneeDrives: { emoji: '🕺', kind: 'cardio' },
+  shadowBoxing: { emoji: '🥊', kind: 'cardio' },
   mountainClimbers: { emoji: '🧗', kind: 'cardio' },
   burpees: { emoji: '💥', kind: 'cardio', jumps: true },
   skaters: { emoji: '⛸️', kind: 'cardio', jumps: true },
@@ -63,10 +66,10 @@ export const hasJumps = (key: ExerciseKey) => 'jumps' in EXERCISES[key]
 
 /** Low-impact swaps for jumping moves, for quiet homes and tender knees */
 export const QUIET_SWAP: Partial<Record<ExerciseKey, ExerciseKey>> = {
-  jumpingJacks: 'marchInPlace',
-  highKnees: 'marchInPlace',
+  jumpingJacks: 'stepJacks',
+  highKnees: 'kneeDrives',
   buttKicks: 'marchInPlace',
-  burpees: 'squats',
+  burpees: 'shadowBoxing',
   skaters: 'lunges',
   jumpSquats: 'squats',
 }
