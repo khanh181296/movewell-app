@@ -18,8 +18,9 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Hoy",
+    "settings": "Ajustes",
+    "progress": "Progreso"
   },
   "settings": {
     "title": "Ajustes",
@@ -49,8 +50,12 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title": "Hora de moverse 💪",
+    "body1": "Solo unos minutos hoy. ¡Tu compañero ya ha calentado!",
+    "body2": "Un entrenamiento rápido ahora y una tarde mejor.",
+    "body3": "Mantén tu racha: basta con una rutina corta.",
+    "body4": "¿Rígido de estar sentado? Prueba 5 minutos de estiramientos.",
+    "body5": "Cada movimiento suma. ¡Cuando quieras!"
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +167,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Entrenamientos cortos en casa con un entrenador alegre. Elige tu idioma.",
+    "remindersHint": "Un aviso amable por la tarde, que se salta si ya te has movido",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -188,13 +193,310 @@
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   },
-  "home": {
-    "title": "¡Hola! 👋",
-    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
-  },
   "meals": {
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "today": {
+    "greeting": {
+      "night": "¿Aún despierto?",
+      "morning": "Buenos días",
+      "afternoon": "Buenas tardes",
+      "evening": "Buenas noches"
+    },
+    "title": "A moverse hoy",
+    "titleDone": "¡Hoy ya te has movido! 🎉",
+    "streak_one": "{{count}} día",
+    "streak_other": "{{count}} días",
+    "suggested": "Propuesta de hoy",
+    "meta": "{{minutes}} min · {{count}} ejercicios",
+    "start": "Empezar",
+    "week": "Esta semana",
+    "goal": "{{done}}/{{goal}} días",
+    "goalMet": "¡Objetivo cumplido! ⭐",
+    "routines": "Entrenamientos",
+    "mine": "Mis entrenamientos",
+    "create": "Crear",
+    "mineEmpty": "Combina tus ejercicios favoritos en tu propio entrenamiento.",
+    "safety": "Escucha a tu cuerpo. Para si sientes dolor, mareo o falta de aire, y consulta a un médico antes de empezar si tienes algún problema de salud."
+  },
+  "levels": {
+    "easy": "Fácil",
+    "medium": "Medio",
+    "hard": "Difícil"
+  },
+  "kinds": {
+    "cardio": "Cardio",
+    "strength": "Fuerza",
+    "core": "Abdomen",
+    "stretch": "Estirar"
+  },
+  "routines": {
+    "full7": {
+      "name": "Cuerpo entero en 7 min",
+      "desc": "12 ejercicios clásicos, 30 segundos cada uno"
+    },
+    "wakeUp": {
+      "name": "Despertar matutino",
+      "desc": "Suelta el cuerpo y activa la circulación"
+    },
+    "deskBreak": {
+      "name": "Pausa de oficina",
+      "desc": "Deshaz horas sentado, sin sudar"
+    },
+    "core": {
+      "name": "Abdomen a tope",
+      "desc": "Abdomen y espalda, dos rondas"
+    },
+    "legs": {
+      "name": "Piernas y glúteos",
+      "desc": "Sentadillas, zancadas y puentes"
+    },
+    "upper": {
+      "name": "Tren superior",
+      "desc": "Brazos, pecho y hombros"
+    },
+    "cardio": {
+      "name": "Cardio explosivo",
+      "desc": "Acelera el corazón, tres rondas"
+    },
+    "bedtime": {
+      "name": "Estiramientos para dormir",
+      "desc": "Estiramientos lentos para relajarte"
+    }
+  },
+  "plan": {
+    "start": "Empezar entrenamiento",
+    "edit": "Editar entrenamiento",
+    "copy": "Copiar y personalizar",
+    "moves_one": "{{count}} ejercicio",
+    "moves_other": "{{count}} ejercicios",
+    "timing": "{{work}} s de trabajo · {{rest}} s de descanso",
+    "rounds_one": "{{count}} ronda",
+    "rounds_other": "{{count}} rondas",
+    "voice": "Entrenador por voz",
+    "voiceHint": "Anuncia cada ejercicio y descanso",
+    "quiet": "Modo silencioso",
+    "quietHint": "Cambia los saltos por ejercicios de bajo impacto",
+    "sides": "(ambos lados)"
+  },
+  "player": {
+    "sayReady": "Prepárate. Primero: {{name}}",
+    "sayRest": "Descansa. Siguiente: {{name}}",
+    "saySwitch": "Cambia de lado",
+    "sayDone": "¡Muy bien! Entrenamiento completado.",
+    "getReady": "Prepárate",
+    "rest": "Descanso",
+    "round": "Ronda {{round}} de {{rounds}}",
+    "move": "Ejercicio {{number}} de {{count}}",
+    "next": "Siguiente: {{name}}",
+    "sides": "Cambia de lado a mitad",
+    "voice": "Entrenador por voz",
+    "previous": "Anterior",
+    "pause": "Pausa",
+    "resume": "Continuar",
+    "skip": "Saltar",
+    "quit": "Parar",
+    "quitTitle": "¿Parar este entrenamiento?",
+    "quitHint": "Acaba de empezar, así que no se guardará.",
+    "saveTitle": "¿Guardar lo que has hecho?",
+    "saveHint": "Te has movido {{minutes}} min. ¿Lo guardamos en tu progreso?",
+    "save": "Guardar",
+    "discard": "No guardar",
+    "missing": "Este entrenamiento ya no existe",
+    "doneTitle": "¡Entrenamiento hecho!",
+    "minutes": "minutos",
+    "moves": "ejercicios",
+    "streak": "días seguidos",
+    "doneHint": "Bebe agua y estira un poco. ¡Hasta mañana!",
+    "finish": "Hecho",
+    "tooShort": "Demasiado corto para guardarlo. ¡La próxima vez, una ronda completa!"
+  },
+  "routine": {
+    "titleNew": "Nuevo entrenamiento",
+    "titleEdit": "Editar entrenamiento",
+    "copyName": "Mi {{name}}",
+    "name": "Nombre",
+    "namePlaceholder": "p. ej. Pausa de comida",
+    "moves": "Ejercicios ({{count}})",
+    "movesEmpty": "Toca los ejercicios de abajo para añadirlos.",
+    "add": "Añadir ejercicios",
+    "up": "Subir",
+    "down": "Bajar",
+    "remove": "Quitar",
+    "work": "Cada ejercicio",
+    "rest": "Descanso entre",
+    "rounds": "Rondas",
+    "seconds": "{{count}} s",
+    "noRest": "Sin descanso",
+    "save": "Guardar · {{minutes}} min",
+    "saveEmpty": "Guardar",
+    "nameRequired": "Ponle un nombre a tu entrenamiento",
+    "movesRequired": "Añade al menos un ejercicio",
+    "saved": "{{name}} guardado",
+    "deleteConfirm": "¿Eliminar {{name}}?",
+    "tooMany": "Hasta {{count}} ejercicios por entrenamiento"
+  },
+  "progress": {
+    "title": "Progreso",
+    "streak_one": "día seguido",
+    "streak_other": "días seguidos",
+    "goal": "Objetivo semanal",
+    "goalHint": "Cuántos días a la semana quieres moverte",
+    "goalDays_one": "{{count}} día",
+    "goalDays_other": "{{count}} días",
+    "last7": "Últimos 7 días",
+    "last30": "Últimos 30 días",
+    "workouts": "Entrenamientos",
+    "minutes": "Minutos",
+    "days": "Días activos",
+    "moves": "Ejercicios hechos",
+    "chart": "Minutos por día",
+    "favourites": "Entrenamientos favoritos",
+    "times_one": "{{count}} vez",
+    "times_other": "{{count}} veces",
+    "history": "Historial",
+    "empty": "Aquí aparecerán tus entrenamientos terminados.",
+    "remove": "Quitar",
+    "removeConfirm": "¿Quitar este entrenamiento del historial?"
+  },
+  "moves": {
+    "jumpingJacks": {
+      "name": "Saltos de tijera",
+      "how": "Salta separando los pies y sube los brazos por encima de la cabeza; vuelve al inicio."
+    },
+    "highKnees": {
+      "name": "Rodillas arriba",
+      "how": "Corre en el sitio subiendo las rodillas a la altura de la cadera."
+    },
+    "marchInPlace": {
+      "name": "Marcha en el sitio",
+      "how": "Marcha en el sitio balanceando los brazos a ritmo cómodo."
+    },
+    "mountainClimbers": {
+      "name": "Escaladores",
+      "how": "En plancha alta, lleva las rodillas al pecho de forma alterna."
+    },
+    "burpees": {
+      "name": "Burpees",
+      "how": "Agáchate, apoya las manos, lleva los pies atrás a plancha, vuelve y ponte de pie."
+    },
+    "skaters": {
+      "name": "Patinador",
+      "how": "Salta de lado a lado y cae sobre un pie, como un patinador."
+    },
+    "buttKicks": {
+      "name": "Talones al glúteo",
+      "how": "Trota en el sitio llevando los talones hacia los glúteos."
+    },
+    "jumpSquats": {
+      "name": "Sentadillas con salto",
+      "how": "Baja en sentadilla, salta y aterriza suave de nuevo abajo."
+    },
+    "squats": {
+      "name": "Sentadillas",
+      "how": "Pies a la anchura de la cadera, siéntate hacia atrás como en una silla y sube."
+    },
+    "pushups": {
+      "name": "Flexiones",
+      "how": "Manos bajo los hombros, cuerpo recto; baja el pecho y empuja hacia arriba."
+    },
+    "kneePushups": {
+      "name": "Flexiones de rodillas",
+      "how": "Flexión con las rodillas en el suelo: más fácil, misma técnica."
+    },
+    "lunges": {
+      "name": "Zancadas",
+      "how": "Da un paso al frente y baja hasta doblar ambas rodillas; vuelve."
+    },
+    "wallSit": {
+      "name": "Sentadilla en pared",
+      "how": "Espalda contra la pared, baja hasta tener los muslos rectos y mantén."
+    },
+    "gluteBridge": {
+      "name": "Puente de glúteos",
+      "how": "Boca arriba con rodillas dobladas, sube la cadera y baja."
+    },
+    "chairDips": {
+      "name": "Fondos en silla",
+      "how": "Manos en una silla firme detrás de ti; dobla los codos para bajar y sube."
+    },
+    "calfRaises": {
+      "name": "Elevación de talones",
+      "how": "Sube de puntillas, pausa y baja despacio."
+    },
+    "stepUps": {
+      "name": "Subir escalón",
+      "how": "Sube a un escalón firme o al primer peldaño y baja."
+    },
+    "plank": {
+      "name": "Plancha",
+      "how": "Sobre antebrazos y puntas de los pies, cuerpo en línea recta y mantén."
+    },
+    "sidePlank": {
+      "name": "Plancha lateral",
+      "how": "Sobre un antebrazo, sube la cadera con el cuerpo recto y mantén."
+    },
+    "crunches": {
+      "name": "Abdominales",
+      "how": "Boca arriba, rodillas dobladas, despega los hombros del suelo."
+    },
+    "bicycleCrunches": {
+      "name": "Abdominales bicicleta",
+      "how": "Pedalea con las piernas y lleva cada codo a la rodilla contraria."
+    },
+    "legRaises": {
+      "name": "Elevación de piernas",
+      "how": "Boca arriba, sube las piernas rectas y bájalas despacio."
+    },
+    "superman": {
+      "name": "Superman",
+      "how": "Boca abajo, levanta un poco los brazos y las piernas del suelo."
+    },
+    "deadBug": {
+      "name": "Bicho muerto",
+      "how": "Boca arriba con brazos arriba; baja un brazo y la pierna contraria y cambia."
+    },
+    "armCircles": {
+      "name": "Círculos de brazos",
+      "how": "Brazos en cruz, dibuja círculos pequeños y cambia de sentido."
+    },
+    "neckRolls": {
+      "name": "Giros de cuello",
+      "how": "Gira la cabeza suavemente en medios círculos de hombro a hombro."
+    },
+    "shoulderStretch": {
+      "name": "Estiramiento de hombro",
+      "how": "Cruza un brazo sobre el pecho con la otra mano y mantén."
+    },
+    "chestOpener": {
+      "name": "Apertura de pecho",
+      "how": "Entrelaza las manos tras la espalda y súbelas suave abriendo el pecho."
+    },
+    "sideBend": {
+      "name": "Inclinación lateral",
+      "how": "Estira un brazo por encima de la cabeza e inclínate suave al otro lado."
+    },
+    "torsoTwist": {
+      "name": "Giro de tronco",
+      "how": "Pies firmes, gira suave el tronco de lado a lado."
+    },
+    "catCow": {
+      "name": "Gato-vaca",
+      "how": "A cuatro patas, redondea la espalda hacia arriba y luego húndela."
+    },
+    "childPose": {
+      "name": "Postura del niño",
+      "how": "De rodillas, siéntate sobre los talones y estira los brazos al frente."
+    },
+    "hamstringStretch": {
+      "name": "Estiramiento isquiotibial",
+      "how": "Un talón adelante con la pierna recta e inclínate desde la cadera."
+    },
+    "quadStretch": {
+      "name": "Estiramiento de cuádriceps",
+      "how": "De pie, sujeta un pie detrás hacia el glúteo. Apóyate en la pared si hace falta."
+    }
   }
 }

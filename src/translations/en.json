@@ -18,8 +18,9 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Today",
+    "settings": "Settings",
+    "progress": "Progress"
   },
   "settings": {
     "title": "Settings",
@@ -49,8 +50,12 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Time to move 💪",
+    "body1": "Just a few minutes today. Your buddy is warmed up!",
+    "body2": "A quick workout now, a better evening after.",
+    "body3": "Keep your streak going: one short routine is enough.",
+    "body4": "Stiff from sitting? Try a 5-minute stretch.",
+    "body5": "Small moves add up. Ready when you are!"
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +167,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Short home workouts with a cheerful coach. Pick your language.",
+    "remindersHint": "One friendly nudge in the evening, skipped once you have moved",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -188,13 +193,310 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
   "meals": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "today": {
+    "greeting": {
+      "night": "Still up?",
+      "morning": "Good morning",
+      "afternoon": "Good afternoon",
+      "evening": "Good evening"
+    },
+    "title": "Let's move today",
+    "titleDone": "You moved today! 🎉",
+    "streak_one": "{{count}} day",
+    "streak_other": "{{count}} days",
+    "suggested": "Today's pick",
+    "meta": "{{minutes}} min · {{count}} moves",
+    "start": "Start",
+    "week": "This week",
+    "goal": "{{done}}/{{goal}} days",
+    "goalMet": "Goal reached! ⭐",
+    "routines": "Workouts",
+    "mine": "My workouts",
+    "create": "Create",
+    "mineEmpty": "Mix your favourite moves into your own workout.",
+    "safety": "Listen to your body. Stop if you feel pain, dizziness or shortness of breath, and check with a doctor before starting if you have a health condition."
+  },
+  "levels": {
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "kinds": {
+    "cardio": "Cardio",
+    "strength": "Strength",
+    "core": "Core",
+    "stretch": "Stretch"
+  },
+  "routines": {
+    "full7": {
+      "name": "7-minute full body",
+      "desc": "12 classic moves, 30 seconds each"
+    },
+    "wakeUp": {
+      "name": "Morning wake-up",
+      "desc": "Loosen up and get the blood flowing"
+    },
+    "deskBreak": {
+      "name": "Desk break",
+      "desc": "Undo hours of sitting, no sweat"
+    },
+    "core": {
+      "name": "Core burner",
+      "desc": "Abs and back, two rounds"
+    },
+    "legs": {
+      "name": "Legs & glutes",
+      "desc": "Squats, lunges and bridges"
+    },
+    "upper": {
+      "name": "Upper body",
+      "desc": "Arms, chest and shoulders"
+    },
+    "cardio": {
+      "name": "Cardio burst",
+      "desc": "Get your heart pumping, three rounds"
+    },
+    "bedtime": {
+      "name": "Bedtime stretch",
+      "desc": "Slow stretches to wind down"
+    }
+  },
+  "plan": {
+    "start": "Start workout",
+    "edit": "Edit workout",
+    "copy": "Copy and customise",
+    "moves_one": "{{count}} move",
+    "moves_other": "{{count}} moves",
+    "timing": "{{work}}s on · {{rest}}s rest",
+    "rounds_one": "{{count}} round",
+    "rounds_other": "{{count}} rounds",
+    "voice": "Voice coach",
+    "voiceHint": "Calls out each move and rest",
+    "quiet": "Quiet mode",
+    "quietHint": "Swaps jumping moves for low-impact ones",
+    "sides": "(both sides)"
+  },
+  "player": {
+    "sayReady": "Get ready. First up: {{name}}",
+    "sayRest": "Rest. Next: {{name}}",
+    "saySwitch": "Switch sides",
+    "sayDone": "Great job! Workout complete.",
+    "getReady": "Get ready",
+    "rest": "Rest",
+    "round": "Round {{round}} of {{rounds}}",
+    "move": "Move {{number}} of {{count}}",
+    "next": "Next: {{name}}",
+    "sides": "Switch sides half way",
+    "voice": "Voice coach",
+    "previous": "Previous",
+    "pause": "Pause",
+    "resume": "Resume",
+    "skip": "Skip",
+    "quit": "Stop",
+    "quitTitle": "Stop this workout?",
+    "quitHint": "It has only just started, so it will not be saved.",
+    "saveTitle": "Save what you did?",
+    "saveHint": "You've moved for {{minutes}} min. Save it to your progress?",
+    "save": "Save",
+    "discard": "Don't save",
+    "missing": "This workout no longer exists",
+    "doneTitle": "Workout done!",
+    "minutes": "minutes",
+    "moves": "moves",
+    "streak": "day streak",
+    "doneHint": "Drink some water and stretch a little. See you tomorrow!",
+    "finish": "Done",
+    "tooShort": "Too short to save. Try a full round next time!"
+  },
+  "routine": {
+    "titleNew": "New workout",
+    "titleEdit": "Edit workout",
+    "copyName": "My {{name}}",
+    "name": "Name",
+    "namePlaceholder": "e.g. Lunch break",
+    "moves": "Moves ({{count}})",
+    "movesEmpty": "Tap moves below to add them.",
+    "add": "Add moves",
+    "up": "Move up",
+    "down": "Move down",
+    "remove": "Remove",
+    "work": "Each move",
+    "rest": "Rest between",
+    "rounds": "Rounds",
+    "seconds": "{{count}}s",
+    "noRest": "No rest",
+    "save": "Save · {{minutes}} min",
+    "saveEmpty": "Save",
+    "nameRequired": "Give your workout a name",
+    "movesRequired": "Add at least one move",
+    "saved": "{{name}} saved",
+    "deleteConfirm": "Delete {{name}}?",
+    "tooMany": "Up to {{count}} moves in one workout"
+  },
+  "progress": {
+    "title": "Progress",
+    "streak_one": "day in a row",
+    "streak_other": "days in a row",
+    "goal": "Weekly goal",
+    "goalHint": "How many days a week you want to move",
+    "goalDays_one": "{{count}} day",
+    "goalDays_other": "{{count}} days",
+    "last7": "Last 7 days",
+    "last30": "Last 30 days",
+    "workouts": "Workouts",
+    "minutes": "Minutes",
+    "days": "Active days",
+    "moves": "Moves done",
+    "chart": "Minutes per day",
+    "favourites": "Favourite workouts",
+    "times_one": "{{count}} time",
+    "times_other": "{{count}} times",
+    "history": "History",
+    "empty": "Your finished workouts will show up here.",
+    "remove": "Remove",
+    "removeConfirm": "Remove this workout from your history?"
+  },
+  "moves": {
+    "jumpingJacks": {
+      "name": "Jumping jacks",
+      "how": "Jump your feet apart while raising your arms overhead, then jump back."
+    },
+    "highKnees": {
+      "name": "High knees",
+      "how": "Run on the spot, bringing your knees up to hip height."
+    },
+    "marchInPlace": {
+      "name": "March in place",
+      "how": "March on the spot, swinging your arms, at an easy pace."
+    },
+    "mountainClimbers": {
+      "name": "Mountain climbers",
+      "how": "From a high plank, drive your knees towards your chest one at a time."
+    },
+    "burpees": {
+      "name": "Burpees",
+      "how": "Squat, hands down, step or jump back to a plank, return and stand up tall."
+    },
+    "skaters": {
+      "name": "Skaters",
+      "how": "Leap side to side, landing on one foot like a speed skater."
+    },
+    "buttKicks": {
+      "name": "Butt kicks",
+      "how": "Jog on the spot, kicking your heels up towards your glutes."
+    },
+    "jumpSquats": {
+      "name": "Jump squats",
+      "how": "Squat down, then jump up and land softly back into the squat."
+    },
+    "squats": {
+      "name": "Squats",
+      "how": "Feet hip-width apart, sit back as if onto a chair, then stand up."
+    },
+    "pushups": {
+      "name": "Push-ups",
+      "how": "Hands under shoulders, body straight, lower your chest and push back up."
+    },
+    "kneePushups": {
+      "name": "Knee push-ups",
+      "how": "A push-up with your knees on the floor: easier, same good form."
+    },
+    "lunges": {
+      "name": "Lunges",
+      "how": "Step forward and lower until both knees bend, then push back."
+    },
+    "wallSit": {
+      "name": "Wall sit",
+      "how": "Back against a wall, slide down until your thighs are level and hold."
+    },
+    "gluteBridge": {
+      "name": "Glute bridge",
+      "how": "Lie on your back, knees bent, and lift your hips up, then lower."
+    },
+    "chairDips": {
+      "name": "Chair dips",
+      "how": "Hands on a sturdy chair behind you, bend your elbows to dip, then press up."
+    },
+    "calfRaises": {
+      "name": "Calf raises",
+      "how": "Rise up onto your toes, pause, and lower slowly."
+    },
+    "stepUps": {
+      "name": "Step-ups",
+      "how": "Step up onto a sturdy step or bottom stair and back down."
+    },
+    "plank": {
+      "name": "Plank",
+      "how": "On your forearms and toes, keep your body in a straight line and hold."
+    },
+    "sidePlank": {
+      "name": "Side plank",
+      "how": "On one forearm, lift your hips so your body is straight, and hold."
+    },
+    "crunches": {
+      "name": "Crunches",
+      "how": "Lie on your back, knees bent, and curl your shoulders up off the floor."
+    },
+    "bicycleCrunches": {
+      "name": "Bicycle crunches",
+      "how": "Pedal your legs and bring each elbow towards the opposite knee."
+    },
+    "legRaises": {
+      "name": "Leg raises",
+      "how": "Lie on your back and lift your straight legs up, then lower them slowly."
+    },
+    "superman": {
+      "name": "Superman",
+      "how": "Lie face down and lift your arms and legs a little off the floor."
+    },
+    "deadBug": {
+      "name": "Dead bug",
+      "how": "On your back, arms up, lower one arm and the opposite leg, then switch."
+    },
+    "armCircles": {
+      "name": "Arm circles",
+      "how": "Arms out to the sides, draw small circles, then change direction."
+    },
+    "neckRolls": {
+      "name": "Neck rolls",
+      "how": "Gently roll your head in half circles from shoulder to shoulder."
+    },
+    "shoulderStretch": {
+      "name": "Shoulder stretch",
+      "how": "Pull one arm across your chest with the other hand and hold."
+    },
+    "chestOpener": {
+      "name": "Chest opener",
+      "how": "Clasp your hands behind your back and gently lift, opening your chest."
+    },
+    "sideBend": {
+      "name": "Side bend",
+      "how": "Reach one arm overhead and lean gently to the other side."
+    },
+    "torsoTwist": {
+      "name": "Torso twist",
+      "how": "Feet planted, gently turn your upper body from side to side."
+    },
+    "catCow": {
+      "name": "Cat-cow",
+      "how": "On hands and knees, round your back up, then let it dip down."
+    },
+    "childPose": {
+      "name": "Child's pose",
+      "how": "Kneel, sit back on your heels and stretch your arms forward on the floor."
+    },
+    "hamstringStretch": {
+      "name": "Hamstring stretch",
+      "how": "Put one heel forward, leg straight, and hinge forward from the hips."
+    },
+    "quadStretch": {
+      "name": "Quad stretch",
+      "how": "Stand tall, hold one foot behind you towards your glutes. Hold a wall if needed."
+    }
   }
 }

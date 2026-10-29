@@ -17,8 +17,9 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "오늘",
+    "settings": "설정",
+    "progress": "기록"
   },
   "settings": {
     "title": "설정",
@@ -48,8 +49,12 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title": "움직일 시간이에요 💪",
+    "body1": "오늘은 몇 분만이라도! 친구가 준비운동을 마쳤어요.",
+    "body2": "지금 짧게 운동하면 저녁이 더 개운해요.",
+    "body3": "연속 기록을 이어 가요. 짧은 루틴 하나면 충분해요.",
+    "body4": "오래 앉아 뻐근하세요? 5분 스트레칭 어때요?",
+    "body5": "작은 움직임이 쌓여요. 준비되면 시작해요!"
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "유쾌한 코치와 함께하는 짧은 홈트레이닝. 언어를 골라 주세요.",
+    "remindersHint": "저녁에 한 번 다정하게 알려 드려요. 운동하면 건너뛰어요",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -187,13 +192,304 @@
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   },
-  "home": {
-    "title": "안녕하세요! 👋",
-    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
-  },
   "meals": {
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "today": {
+    "greeting": {
+      "night": "아직 안 주무세요?",
+      "morning": "좋은 아침이에요",
+      "afternoon": "좋은 오후예요",
+      "evening": "좋은 저녁이에요"
+    },
+    "title": "오늘도 움직여요",
+    "titleDone": "오늘 운동 완료! 🎉",
+    "streak_other": "{{count}}일",
+    "suggested": "오늘의 추천",
+    "meta": "{{minutes}}분 · 동작 {{count}}개",
+    "start": "시작",
+    "week": "이번 주",
+    "goal": "{{done}}/{{goal}}일",
+    "goalMet": "목표 달성! ⭐",
+    "routines": "운동",
+    "mine": "내 운동",
+    "create": "만들기",
+    "mineEmpty": "좋아하는 동작을 모아 나만의 운동을 만들어 보세요.",
+    "safety": "몸의 신호에 귀 기울이세요. 통증, 어지러움, 숨참이 있으면 멈추고, 건강 문제가 있다면 시작 전에 의사와 상담하세요."
+  },
+  "levels": {
+    "easy": "쉬움",
+    "medium": "보통",
+    "hard": "어려움"
+  },
+  "kinds": {
+    "cardio": "유산소",
+    "strength": "근력",
+    "core": "코어",
+    "stretch": "스트레칭"
+  },
+  "routines": {
+    "full7": {
+      "name": "7분 전신 운동",
+      "desc": "클래식 동작 12개, 각 30초"
+    },
+    "wakeUp": {
+      "name": "아침 깨우기",
+      "desc": "몸을 풀고 혈액순환을 깨워요"
+    },
+    "deskBreak": {
+      "name": "책상 휴식",
+      "desc": "오래 앉은 몸을 땀 없이 풀어요"
+    },
+    "core": {
+      "name": "코어 불태우기",
+      "desc": "복근과 등, 2라운드"
+    },
+    "legs": {
+      "name": "하체와 엉덩이",
+      "desc": "스쿼트, 런지, 브리지"
+    },
+    "upper": {
+      "name": "상체",
+      "desc": "팔, 가슴, 어깨"
+    },
+    "cardio": {
+      "name": "유산소 폭발",
+      "desc": "심장을 뛰게, 3라운드"
+    },
+    "bedtime": {
+      "name": "잠들기 전 스트레칭",
+      "desc": "천천히 풀며 하루를 마무리"
+    }
+  },
+  "plan": {
+    "start": "운동 시작",
+    "edit": "운동 수정",
+    "copy": "복사해서 바꾸기",
+    "moves_other": "동작 {{count}}개",
+    "timing": "운동 {{work}}초 · 휴식 {{rest}}초",
+    "rounds_other": "{{count}}라운드",
+    "voice": "음성 코치",
+    "voiceHint": "동작과 휴식을 소리로 알려 줘요",
+    "quiet": "조용한 모드",
+    "quietHint": "점프 동작을 저충격 동작으로 바꿔요",
+    "sides": "(양쪽)"
+  },
+  "player": {
+    "sayReady": "준비하세요. 첫 동작은 {{name}}",
+    "sayRest": "휴식. 다음은 {{name}}",
+    "saySwitch": "반대쪽",
+    "sayDone": "잘했어요! 운동 완료.",
+    "getReady": "준비",
+    "rest": "휴식",
+    "round": "{{rounds}}라운드 중 {{round}}",
+    "move": "{{count}}개 중 {{number}}번째",
+    "next": "다음: {{name}}",
+    "sides": "중간에 반대쪽으로 바꿔요",
+    "voice": "음성 코치",
+    "previous": "이전",
+    "pause": "일시정지",
+    "resume": "계속",
+    "skip": "건너뛰기",
+    "quit": "그만하기",
+    "quitTitle": "운동을 그만할까요?",
+    "quitHint": "방금 시작해서 저장되지 않아요.",
+    "saveTitle": "한 만큼 저장할까요?",
+    "saveHint": "{{minutes}}분 움직였어요. 기록에 저장할까요?",
+    "save": "저장",
+    "discard": "저장 안 함",
+    "missing": "이 운동은 더 이상 없어요",
+    "doneTitle": "운동 완료!",
+    "minutes": "분",
+    "moves": "동작",
+    "streak": "일 연속",
+    "doneHint": "물 한 잔 마시고 가볍게 스트레칭해요. 내일 또 만나요!",
+    "finish": "완료",
+    "tooShort": "너무 짧아서 저장하지 않았어요. 다음엔 한 바퀴 끝까지 해 봐요!"
+  },
+  "routine": {
+    "titleNew": "새 운동",
+    "titleEdit": "운동 수정",
+    "copyName": "나의 {{name}}",
+    "name": "이름",
+    "namePlaceholder": "예: 점심시간",
+    "moves": "동작 ({{count}})",
+    "movesEmpty": "아래 동작을 눌러 추가하세요.",
+    "add": "동작 추가",
+    "up": "위로",
+    "down": "아래로",
+    "remove": "삭제",
+    "work": "동작 시간",
+    "rest": "사이 휴식",
+    "rounds": "라운드",
+    "seconds": "{{count}}초",
+    "noRest": "휴식 없음",
+    "save": "저장 · {{minutes}}분",
+    "saveEmpty": "저장",
+    "nameRequired": "운동 이름을 정해 주세요",
+    "movesRequired": "동작을 하나 이상 추가하세요",
+    "saved": "{{name}} 저장됨",
+    "deleteConfirm": "{{name}}을(를) 삭제할까요?",
+    "tooMany": "한 운동에 최대 {{count}}개 동작"
+  },
+  "progress": {
+    "title": "기록",
+    "streak_other": "일 연속",
+    "goal": "주간 목표",
+    "goalHint": "일주일에 며칠 움직일지 정해요",
+    "goalDays_other": "{{count}}일",
+    "last7": "최근 7일",
+    "last30": "최근 30일",
+    "workouts": "운동 횟수",
+    "minutes": "분",
+    "days": "운동한 날",
+    "moves": "완료한 동작",
+    "chart": "하루 운동 시간(분)",
+    "favourites": "자주 하는 운동",
+    "times_other": "{{count}}회",
+    "history": "지난 운동",
+    "empty": "끝낸 운동이 여기에 표시돼요.",
+    "remove": "삭제",
+    "removeConfirm": "이 운동을 기록에서 삭제할까요?"
+  },
+  "moves": {
+    "jumpingJacks": {
+      "name": "팔벌려뛰기",
+      "how": "발을 벌리며 점프하고 팔을 머리 위로 올렸다가 제자리로 돌아와요."
+    },
+    "highKnees": {
+      "name": "하이니",
+      "how": "제자리에서 달리며 무릎을 엉덩이 높이까지 올려요."
+    },
+    "marchInPlace": {
+      "name": "제자리 걷기",
+      "how": "팔을 흔들며 편한 속도로 제자리에서 걸어요."
+    },
+    "mountainClimbers": {
+      "name": "마운틴 클라이머",
+      "how": "팔을 편 플랭크 자세에서 무릎을 번갈아 가슴 쪽으로 당겨요."
+    },
+    "burpees": {
+      "name": "버피",
+      "how": "쪼그려 손을 짚고 발을 뒤로 보내 플랭크, 다시 당겨 일어서요."
+    },
+    "skaters": {
+      "name": "스케이터",
+      "how": "스피드스케이팅 선수처럼 좌우로 뛰며 한 발로 착지해요."
+    },
+    "buttKicks": {
+      "name": "엉덩이 차기",
+      "how": "제자리에서 뛰며 발뒤꿈치로 엉덩이를 차듯 올려요."
+    },
+    "jumpSquats": {
+      "name": "점프 스쿼트",
+      "how": "스쿼트로 앉았다가 점프하고 부드럽게 착지해요."
+    },
+    "squats": {
+      "name": "스쿼트",
+      "how": "발을 골반 너비로 두고 의자에 앉듯 내려갔다 일어나요."
+    },
+    "pushups": {
+      "name": "푸시업",
+      "how": "손은 어깨 아래, 몸을 일자로 유지하며 가슴을 내렸다 밀어 올려요."
+    },
+    "kneePushups": {
+      "name": "무릎 푸시업",
+      "how": "무릎을 바닥에 대고 하는 푸시업이에요. 쉽지만 자세는 똑같이."
+    },
+    "lunges": {
+      "name": "런지",
+      "how": "한 발을 앞으로 내딛고 양 무릎이 굽도록 내려갔다 돌아와요."
+    },
+    "wallSit": {
+      "name": "월 싯",
+      "how": "벽에 등을 대고 허벅지가 수평이 될 때까지 내려가 버텨요."
+    },
+    "gluteBridge": {
+      "name": "글루트 브리지",
+      "how": "누워서 무릎을 세우고 엉덩이를 들어 올렸다 내려요."
+    },
+    "chairDips": {
+      "name": "의자 딥스",
+      "how": "튼튼한 의자를 뒤로 짚고 팔꿈치를 굽혀 내려갔다 밀어 올려요."
+    },
+    "calfRaises": {
+      "name": "카프 레이즈",
+      "how": "발끝으로 올라섰다가 잠시 멈추고 천천히 내려와요."
+    },
+    "stepUps": {
+      "name": "스텝 업",
+      "how": "튼튼한 발판이나 계단 첫 칸에 올라섰다 내려와요."
+    },
+    "plank": {
+      "name": "플랭크",
+      "how": "팔뚝과 발끝으로 몸을 일자로 유지하며 버텨요."
+    },
+    "sidePlank": {
+      "name": "사이드 플랭크",
+      "how": "한쪽 팔뚝으로 버티며 엉덩이를 들어 몸을 일자로 유지해요."
+    },
+    "crunches": {
+      "name": "크런치",
+      "how": "누워서 무릎을 세우고 어깨를 바닥에서 말아 올려요."
+    },
+    "bicycleCrunches": {
+      "name": "바이시클 크런치",
+      "how": "자전거 타듯 다리를 움직이며 팔꿈치를 반대쪽 무릎으로 가져가요."
+    },
+    "legRaises": {
+      "name": "레그 레이즈",
+      "how": "누워서 다리를 곧게 들어 올렸다 천천히 내려요."
+    },
+    "superman": {
+      "name": "슈퍼맨",
+      "how": "엎드려서 팔과 다리를 바닥에서 살짝 들어 올려요."
+    },
+    "deadBug": {
+      "name": "데드버그",
+      "how": "누워서 팔을 들고 한 팔과 반대 다리를 내렸다 바꿔요."
+    },
+    "armCircles": {
+      "name": "팔 돌리기",
+      "how": "팔을 옆으로 뻗어 작은 원을 그리다 방향을 바꿔요."
+    },
+    "neckRolls": {
+      "name": "목 돌리기",
+      "how": "어깨에서 어깨로 머리를 반원 그리듯 부드럽게 돌려요."
+    },
+    "shoulderStretch": {
+      "name": "어깨 스트레칭",
+      "how": "한 팔을 가슴 앞으로 가로질러 다른 손으로 당겨 유지해요."
+    },
+    "chestOpener": {
+      "name": "가슴 열기",
+      "how": "등 뒤로 손을 깍지 끼고 살짝 들어 가슴을 펴요."
+    },
+    "sideBend": {
+      "name": "옆구리 늘리기",
+      "how": "한 팔을 머리 위로 뻗고 반대쪽으로 부드럽게 기울여요."
+    },
+    "torsoTwist": {
+      "name": "몸통 비틀기",
+      "how": "발을 고정하고 상체를 좌우로 부드럽게 돌려요."
+    },
+    "catCow": {
+      "name": "고양이-소 자세",
+      "how": "네발 자세에서 등을 둥글게 올렸다가 아래로 내려요."
+    },
+    "childPose": {
+      "name": "아기 자세",
+      "how": "무릎 꿇고 발뒤꿈치에 앉아 팔을 바닥 앞으로 쭉 뻗어요."
+    },
+    "hamstringStretch": {
+      "name": "햄스트링 스트레칭",
+      "how": "한 발 뒤꿈치를 앞에 두고 다리를 편 채 엉덩이부터 숙여요."
+    },
+    "quadStretch": {
+      "name": "허벅지 앞 스트레칭",
+      "how": "똑바로 서서 한 발을 뒤로 잡아 엉덩이 쪽으로 당겨요. 필요하면 벽을 짚어요."
+    }
   }
 }

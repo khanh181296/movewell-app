@@ -91,6 +91,9 @@ function RootLayout() {
       <Stack screenOptions={{ headerShown: false }}>
         <Stack.Screen name="(app)" />
         <Stack.Screen name="body" />
+        <Stack.Screen name="plan" />
+        <Stack.Screen name="routine" />
+        <Stack.Screen name="workout" options={{ gestureEnabled: false }} />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="legal/[doc]" />

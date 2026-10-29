@@ -18,8 +18,9 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Hôm nay",
+    "settings": "Cài đặt",
+    "progress": "Tiến độ"
   },
   "settings": {
     "title": "Cài đặt",
@@ -49,8 +50,12 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Vận động thôi 💪",
+    "body1": "Chỉ vài phút hôm nay thôi. Bạn tập cùng đã khởi động sẵn rồi!",
+    "body2": "Tập nhanh bây giờ, buổi tối thêm khoan khoái.",
+    "body3": "Giữ chuỗi ngày tập nhé: một bài ngắn là đủ.",
+    "body4": "Ngồi lâu mỏi người? Thử 5 phút giãn cơ.",
+    "body5": "Mỗi chút vận động đều đáng giá. Sẵn sàng chưa?"
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +167,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Bài tập ngắn tại nhà cùng huấn luyện viên vui tính. Chọn ngôn ngữ nhé.",
+    "remindersHint": "Một lời nhắc nhẹ buổi tối, tự bỏ qua khi bạn đã tập",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -188,13 +193,304 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
   "meals": {
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "today": {
+    "greeting": {
+      "night": "Vẫn còn thức à?",
+      "morning": "Chào buổi sáng",
+      "afternoon": "Chào buổi chiều",
+      "evening": "Chào buổi tối"
+    },
+    "title": "Hôm nay vận động nhé",
+    "titleDone": "Hôm nay đã tập rồi! 🎉",
+    "streak_other": "{{count}} ngày",
+    "suggested": "Gợi ý hôm nay",
+    "meta": "{{minutes}} phút · {{count}} động tác",
+    "start": "Bắt đầu",
+    "week": "Tuần này",
+    "goal": "{{done}}/{{goal}} ngày",
+    "goalMet": "Đạt mục tiêu! ⭐",
+    "routines": "Bài tập",
+    "mine": "Bài của tôi",
+    "create": "Tạo bài",
+    "mineEmpty": "Ghép các động tác yêu thích thành bài tập của riêng bạn.",
+    "safety": "Hãy lắng nghe cơ thể. Dừng lại nếu thấy đau, chóng mặt hoặc khó thở, và hỏi ý kiến bác sĩ trước khi tập nếu bạn có vấn đề sức khoẻ."
+  },
+  "levels": {
+    "easy": "Dễ",
+    "medium": "Vừa",
+    "hard": "Khó"
+  },
+  "kinds": {
+    "cardio": "Tim mạch",
+    "strength": "Sức mạnh",
+    "core": "Bụng",
+    "stretch": "Giãn cơ"
+  },
+  "routines": {
+    "full7": {
+      "name": "Toàn thân 7 phút",
+      "desc": "12 động tác kinh điển, mỗi động tác 30 giây"
+    },
+    "wakeUp": {
+      "name": "Khởi động buổi sáng",
+      "desc": "Thả lỏng người, máu huyết lưu thông"
+    },
+    "deskBreak": {
+      "name": "Giải lao văn phòng",
+      "desc": "Xua tan mỏi mệt vì ngồi lâu, không đổ mồ hôi"
+    },
+    "core": {
+      "name": "Đốt mỡ bụng",
+      "desc": "Bụng và lưng, hai hiệp"
+    },
+    "legs": {
+      "name": "Chân và mông",
+      "desc": "Squat, chùng chân và nâng hông"
+    },
+    "upper": {
+      "name": "Thân trên",
+      "desc": "Tay, ngực và vai"
+    },
+    "cardio": {
+      "name": "Cardio bùng nổ",
+      "desc": "Tăng nhịp tim, ba hiệp"
+    },
+    "bedtime": {
+      "name": "Giãn cơ trước khi ngủ",
+      "desc": "Động tác chậm giúp thư giãn"
+    }
+  },
+  "plan": {
+    "start": "Bắt đầu tập",
+    "edit": "Sửa bài tập",
+    "copy": "Sao chép và tuỳ chỉnh",
+    "moves_other": "{{count}} động tác",
+    "timing": "Tập {{work}}s · nghỉ {{rest}}s",
+    "rounds_other": "{{count}} hiệp",
+    "voice": "Giọng hướng dẫn",
+    "voiceHint": "Đọc tên từng động tác và lúc nghỉ",
+    "quiet": "Chế độ yên tĩnh",
+    "quietHint": "Đổi động tác bật nhảy sang động tác nhẹ nhàng",
+    "sides": "(cả hai bên)"
+  },
+  "player": {
+    "sayReady": "Chuẩn bị. Động tác đầu tiên: {{name}}",
+    "sayRest": "Nghỉ. Tiếp theo: {{name}}",
+    "saySwitch": "Đổi bên",
+    "sayDone": "Tuyệt vời! Hoàn thành bài tập.",
+    "getReady": "Chuẩn bị",
+    "rest": "Nghỉ",
+    "round": "Hiệp {{round}}/{{rounds}}",
+    "move": "Động tác {{number}}/{{count}}",
+    "next": "Tiếp theo: {{name}}",
+    "sides": "Đổi bên ở giữa thời gian",
+    "voice": "Giọng hướng dẫn",
+    "previous": "Quay lại",
+    "pause": "Tạm dừng",
+    "resume": "Tiếp tục",
+    "skip": "Bỏ qua",
+    "quit": "Dừng",
+    "quitTitle": "Dừng bài tập?",
+    "quitHint": "Bài vừa mới bắt đầu nên sẽ không được lưu.",
+    "saveTitle": "Lưu phần đã tập?",
+    "saveHint": "Bạn đã tập được {{minutes}} phút. Lưu vào tiến độ nhé?",
+    "save": "Lưu",
+    "discard": "Không lưu",
+    "missing": "Bài tập này không còn nữa",
+    "doneTitle": "Xong bài tập!",
+    "minutes": "phút",
+    "moves": "động tác",
+    "streak": "ngày liên tiếp",
+    "doneHint": "Uống chút nước và giãn cơ nhẹ nhé. Hẹn gặp lại ngày mai!",
+    "finish": "Xong",
+    "tooShort": "Quá ngắn nên chưa lưu. Lần sau tập trọn một lượt nhé!"
+  },
+  "routine": {
+    "titleNew": "Bài tập mới",
+    "titleEdit": "Sửa bài tập",
+    "copyName": "{{name}} của tôi",
+    "name": "Tên",
+    "namePlaceholder": "VD: Giờ nghỉ trưa",
+    "moves": "Động tác ({{count}})",
+    "movesEmpty": "Chạm vào động tác bên dưới để thêm.",
+    "add": "Thêm động tác",
+    "up": "Lên trên",
+    "down": "Xuống dưới",
+    "remove": "Xoá",
+    "work": "Mỗi động tác",
+    "rest": "Nghỉ giữa",
+    "rounds": "Số hiệp",
+    "seconds": "{{count}} giây",
+    "noRest": "Không nghỉ",
+    "save": "Lưu · {{minutes}} phút",
+    "saveEmpty": "Lưu",
+    "nameRequired": "Đặt tên cho bài tập nhé",
+    "movesRequired": "Thêm ít nhất một động tác",
+    "saved": "Đã lưu {{name}}",
+    "deleteConfirm": "Xoá {{name}}?",
+    "tooMany": "Tối đa {{count}} động tác mỗi bài"
+  },
+  "progress": {
+    "title": "Tiến độ",
+    "streak_other": "ngày liên tiếp",
+    "goal": "Mục tiêu mỗi tuần",
+    "goalHint": "Bạn muốn vận động mấy ngày mỗi tuần",
+    "goalDays_other": "{{count}} ngày",
+    "last7": "7 ngày qua",
+    "last30": "30 ngày qua",
+    "workouts": "Buổi tập",
+    "minutes": "Phút",
+    "days": "Ngày có tập",
+    "moves": "Động tác đã làm",
+    "chart": "Số phút mỗi ngày",
+    "favourites": "Bài tập yêu thích",
+    "times_other": "{{count}} lần",
+    "history": "Lịch sử",
+    "empty": "Các buổi tập đã xong sẽ hiện ở đây.",
+    "remove": "Xoá",
+    "removeConfirm": "Xoá buổi tập này khỏi lịch sử?"
+  },
+  "moves": {
+    "jumpingJacks": {
+      "name": "Bật nhảy dang tay",
+      "how": "Bật nhảy dang hai chân, đồng thời vung tay qua đầu, rồi nhảy về tư thế ban đầu."
+    },
+    "highKnees": {
+      "name": "Chạy nâng cao đùi",
+      "how": "Chạy tại chỗ, nâng đầu gối lên ngang hông."
+    },
+    "marchInPlace": {
+      "name": "Đi bộ tại chỗ",
+      "how": "Bước tại chỗ, vung tay nhịp nhàng, tốc độ vừa phải."
+    },
+    "mountainClimbers": {
+      "name": "Leo núi",
+      "how": "Ở tư thế chống đẩy, lần lượt kéo từng gối về phía ngực."
+    },
+    "burpees": {
+      "name": "Burpee",
+      "how": "Ngồi xuống, chống tay, bật hoặc bước chân ra sau thành plank, thu về rồi đứng thẳng."
+    },
+    "skaters": {
+      "name": "Bật nhảy trượt băng",
+      "how": "Bật sang hai bên, tiếp đất bằng một chân như vận động viên trượt băng."
+    },
+    "buttKicks": {
+      "name": "Chạy đá gót",
+      "how": "Chạy tại chỗ, đá gót chân chạm về phía mông."
+    },
+    "jumpSquats": {
+      "name": "Squat bật nhảy",
+      "how": "Ngồi xuống, bật nhảy lên rồi tiếp đất nhẹ nhàng về tư thế squat."
+    },
+    "squats": {
+      "name": "Squat",
+      "how": "Hai chân rộng bằng hông, ngồi ra sau như ngồi ghế rồi đứng lên."
+    },
+    "pushups": {
+      "name": "Chống đẩy",
+      "how": "Tay đặt dưới vai, người thẳng, hạ ngực xuống rồi đẩy lên."
+    },
+    "kneePushups": {
+      "name": "Chống đẩy quỳ gối",
+      "how": "Chống đẩy với đầu gối chạm sàn: nhẹ hơn, giữ đúng tư thế."
+    },
+    "lunges": {
+      "name": "Bước chùng chân",
+      "how": "Bước một chân lên, hạ người đến khi hai gối gập, rồi đẩy về."
+    },
+    "wallSit": {
+      "name": "Ngồi tựa tường",
+      "how": "Lưng áp tường, trượt xuống đến khi đùi song song sàn và giữ yên."
+    },
+    "gluteBridge": {
+      "name": "Nâng hông",
+      "how": "Nằm ngửa, co gối, nâng hông lên cao rồi hạ xuống."
+    },
+    "chairDips": {
+      "name": "Chống tay ghế",
+      "how": "Hai tay chống lên ghế chắc chắn phía sau, gập khuỷu hạ người rồi đẩy lên."
+    },
+    "calfRaises": {
+      "name": "Nhón gót",
+      "how": "Nhón lên mũi chân, dừng một chút rồi hạ xuống chậm."
+    },
+    "stepUps": {
+      "name": "Bước bục",
+      "how": "Bước lên một bậc thang hoặc bục chắc chắn rồi bước xuống."
+    },
+    "plank": {
+      "name": "Plank",
+      "how": "Chống cẳng tay và mũi chân, giữ người thành một đường thẳng."
+    },
+    "sidePlank": {
+      "name": "Plank nghiêng",
+      "how": "Chống một cẳng tay, nâng hông để người thẳng và giữ yên."
+    },
+    "crunches": {
+      "name": "Gập bụng",
+      "how": "Nằm ngửa, co gối, cuộn vai lên khỏi sàn rồi hạ xuống."
+    },
+    "bicycleCrunches": {
+      "name": "Gập bụng đạp xe",
+      "how": "Đạp chân như đạp xe, đưa khuỷu tay về phía đầu gối đối diện."
+    },
+    "legRaises": {
+      "name": "Nâng chân",
+      "how": "Nằm ngửa, nâng hai chân thẳng lên rồi hạ xuống chậm."
+    },
+    "superman": {
+      "name": "Siêu nhân",
+      "how": "Nằm sấp, nâng nhẹ tay và chân lên khỏi sàn."
+    },
+    "deadBug": {
+      "name": "Bọ chết",
+      "how": "Nằm ngửa giơ tay, hạ một tay và chân đối diện xuống rồi đổi bên."
+    },
+    "armCircles": {
+      "name": "Xoay tay",
+      "how": "Dang tay sang hai bên, xoay vòng nhỏ rồi đổi chiều."
+    },
+    "neckRolls": {
+      "name": "Xoay cổ",
+      "how": "Nhẹ nhàng xoay đầu theo nửa vòng từ vai này sang vai kia."
+    },
+    "shoulderStretch": {
+      "name": "Giãn vai",
+      "how": "Dùng tay kia kéo một tay ngang qua ngực và giữ."
+    },
+    "chestOpener": {
+      "name": "Mở ngực",
+      "how": "Đan tay sau lưng, nhẹ nhàng nâng lên để mở rộng ngực."
+    },
+    "sideBend": {
+      "name": "Nghiêng người",
+      "how": "Vươn một tay qua đầu và nghiêng nhẹ sang bên kia."
+    },
+    "torsoTwist": {
+      "name": "Xoay thân",
+      "how": "Giữ chân cố định, nhẹ nhàng xoay thân trên sang hai bên."
+    },
+    "catCow": {
+      "name": "Mèo – bò",
+      "how": "Chống tay và gối, cong lưng lên cao rồi võng lưng xuống."
+    },
+    "childPose": {
+      "name": "Tư thế em bé",
+      "how": "Quỳ, ngồi lên gót chân và duỗi tay về phía trước trên sàn."
+    },
+    "hamstringStretch": {
+      "name": "Giãn đùi sau",
+      "how": "Đặt một gót chân ra trước, chân thẳng, gập người từ hông."
+    },
+    "quadStretch": {
+      "name": "Giãn đùi trước",
+      "how": "Đứng thẳng, cầm một bàn chân kéo về phía mông. Vịn tường nếu cần."
+    }
   }
 }

@@ -17,8 +17,9 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
-    "settings": "设置"
+    "home": "今天",
+    "settings": "设置",
+    "progress": "进度"
   },
   "settings": {
     "title": "设置",
@@ -48,8 +49,12 @@
     "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "title": "该动一动了 💪",
+    "body1": "今天只要几分钟。你的小伙伴已经热好身了！",
+    "body2": "现在快速练一下，晚上更舒服。",
+    "body3": "保持连续记录：一个短训练就够了。",
+    "body4": "久坐僵硬？试试 5 分钟拉伸。",
+    "body5": "一点一滴都算数。准备好就开始吧！"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "跟着开朗的教练，在家做简短的锻炼。请选择语言。",
+    "remindersHint": "傍晚温柔提醒一次，运动过就自动跳过",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -187,13 +192,304 @@
     "noEmail": "意见箱尚未设置。",
     "noMailApp": "找不到邮件应用，请发送到 {{email}}"
   },
-  "home": {
-    "title": "你好！👋",
-    "hint": "这里是 {{app}} 的家。每个 Wellbits 应用都从这里开始。"
-  },
   "meals": {
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "today": {
+    "greeting": {
+      "night": "还没睡吗？",
+      "morning": "早上好",
+      "afternoon": "下午好",
+      "evening": "晚上好"
+    },
+    "title": "今天动起来",
+    "titleDone": "今天已经运动啦！🎉",
+    "streak_other": "{{count}} 天",
+    "suggested": "今日推荐",
+    "meta": "{{minutes}} 分钟 · {{count}} 个动作",
+    "start": "开始",
+    "week": "本周",
+    "goal": "{{done}}/{{goal}} 天",
+    "goalMet": "目标达成！⭐",
+    "routines": "训练",
+    "mine": "我的训练",
+    "create": "创建",
+    "mineEmpty": "把喜欢的动作组合成你自己的训练。",
+    "safety": "倾听身体的声音。如感到疼痛、头晕或呼吸困难请立即停止；如有健康问题，开始前请先咨询医生。"
+  },
+  "levels": {
+    "easy": "简单",
+    "medium": "适中",
+    "hard": "困难"
+  },
+  "kinds": {
+    "cardio": "有氧",
+    "strength": "力量",
+    "core": "核心",
+    "stretch": "拉伸"
+  },
+  "routines": {
+    "full7": {
+      "name": "7 分钟全身训练",
+      "desc": "12 个经典动作，每个 30 秒"
+    },
+    "wakeUp": {
+      "name": "晨间唤醒",
+      "desc": "舒展身体，促进血液循环"
+    },
+    "deskBreak": {
+      "name": "办公室小憩",
+      "desc": "缓解久坐，不出汗"
+    },
+    "core": {
+      "name": "核心燃烧",
+      "desc": "腹部和背部，两轮"
+    },
+    "legs": {
+      "name": "腿部和臀部",
+      "desc": "深蹲、弓步和臀桥"
+    },
+    "upper": {
+      "name": "上半身",
+      "desc": "手臂、胸部和肩膀"
+    },
+    "cardio": {
+      "name": "有氧爆发",
+      "desc": "让心跳加速，三轮"
+    },
+    "bedtime": {
+      "name": "睡前拉伸",
+      "desc": "慢慢拉伸，放松入睡"
+    }
+  },
+  "plan": {
+    "start": "开始训练",
+    "edit": "编辑训练",
+    "copy": "复制并自定义",
+    "moves_other": "{{count}} 个动作",
+    "timing": "运动 {{work}} 秒 · 休息 {{rest}} 秒",
+    "rounds_other": "{{count}} 轮",
+    "voice": "语音教练",
+    "voiceHint": "播报每个动作和休息",
+    "quiet": "安静模式",
+    "quietHint": "把跳跃动作换成低冲击动作",
+    "sides": "（两侧）"
+  },
+  "player": {
+    "sayReady": "准备。第一个动作：{{name}}",
+    "sayRest": "休息。下一个：{{name}}",
+    "saySwitch": "换边",
+    "sayDone": "太棒了！训练完成。",
+    "getReady": "准备",
+    "rest": "休息",
+    "round": "第 {{round}}/{{rounds}} 轮",
+    "move": "第 {{number}}/{{count}} 个动作",
+    "next": "下一个：{{name}}",
+    "sides": "中途换边",
+    "voice": "语音教练",
+    "previous": "上一个",
+    "pause": "暂停",
+    "resume": "继续",
+    "skip": "跳过",
+    "quit": "停止",
+    "quitTitle": "停止这次训练？",
+    "quitHint": "刚刚开始，不会保存。",
+    "saveTitle": "保存已完成的部分？",
+    "saveHint": "你已经运动了 {{minutes}} 分钟。保存到进度吗？",
+    "save": "保存",
+    "discard": "不保存",
+    "missing": "这个训练已不存在",
+    "doneTitle": "训练完成！",
+    "minutes": "分钟",
+    "moves": "个动作",
+    "streak": "天连续",
+    "doneHint": "喝点水，稍微拉伸一下。明天见！",
+    "finish": "完成",
+    "tooShort": "时间太短，未保存。下次完整做一轮吧！"
+  },
+  "routine": {
+    "titleNew": "新训练",
+    "titleEdit": "编辑训练",
+    "copyName": "我的{{name}}",
+    "name": "名称",
+    "namePlaceholder": "例如：午休",
+    "moves": "动作（{{count}}）",
+    "movesEmpty": "点按下方动作即可添加。",
+    "add": "添加动作",
+    "up": "上移",
+    "down": "下移",
+    "remove": "移除",
+    "work": "每个动作",
+    "rest": "间隔休息",
+    "rounds": "轮数",
+    "seconds": "{{count}} 秒",
+    "noRest": "不休息",
+    "save": "保存 · {{minutes}} 分钟",
+    "saveEmpty": "保存",
+    "nameRequired": "给训练起个名字",
+    "movesRequired": "至少添加一个动作",
+    "saved": "已保存 {{name}}",
+    "deleteConfirm": "删除 {{name}}？",
+    "tooMany": "每个训练最多 {{count}} 个动作"
+  },
+  "progress": {
+    "title": "进度",
+    "streak_other": "天连续",
+    "goal": "每周目标",
+    "goalHint": "每周想运动几天",
+    "goalDays_other": "{{count}} 天",
+    "last7": "最近 7 天",
+    "last30": "最近 30 天",
+    "workouts": "训练次数",
+    "minutes": "分钟",
+    "days": "运动天数",
+    "moves": "完成动作",
+    "chart": "每天运动分钟",
+    "favourites": "常做的训练",
+    "times_other": "{{count}} 次",
+    "history": "历史",
+    "empty": "完成的训练会显示在这里。",
+    "remove": "移除",
+    "removeConfirm": "从历史中移除这次训练？"
+  },
+  "moves": {
+    "jumpingJacks": {
+      "name": "开合跳",
+      "how": "跳起时双脚分开、双臂举过头顶，再跳回原位。"
+    },
+    "highKnees": {
+      "name": "高抬腿",
+      "how": "原地跑步，膝盖抬到髋部高度。"
+    },
+    "marchInPlace": {
+      "name": "原地踏步",
+      "how": "摆动双臂，以舒适的节奏原地踏步。"
+    },
+    "mountainClimbers": {
+      "name": "登山跑",
+      "how": "在高位平板支撑姿势下，双膝交替向胸口提拉。"
+    },
+    "burpees": {
+      "name": "波比跳",
+      "how": "下蹲双手撑地，双脚后移成平板，再收回站起。"
+    },
+    "skaters": {
+      "name": "滑冰跳",
+      "how": "像速滑运动员一样左右跳跃，单脚落地。"
+    },
+    "buttKicks": {
+      "name": "后踢腿跑",
+      "how": "原地慢跑，脚跟向臀部踢起。"
+    },
+    "jumpSquats": {
+      "name": "深蹲跳",
+      "how": "下蹲后向上跳起，轻轻落地回到深蹲。"
+    },
+    "squats": {
+      "name": "深蹲",
+      "how": "双脚与髋同宽，像坐椅子一样向后坐下，再站起。"
+    },
+    "pushups": {
+      "name": "俯卧撑",
+      "how": "双手在肩下，身体挺直，胸部下降后推起。"
+    },
+    "kneePushups": {
+      "name": "跪姿俯卧撑",
+      "how": "膝盖着地的俯卧撑：更轻松，动作要领不变。"
+    },
+    "lunges": {
+      "name": "弓步蹲",
+      "how": "向前迈一步，下蹲至双膝弯曲，再蹬回。"
+    },
+    "wallSit": {
+      "name": "靠墙静蹲",
+      "how": "背靠墙下滑至大腿与地面平行，保持住。"
+    },
+    "gluteBridge": {
+      "name": "臀桥",
+      "how": "仰卧屈膝，抬起臀部再放下。"
+    },
+    "chairDips": {
+      "name": "椅子臂屈伸",
+      "how": "双手撑在身后稳固的椅子上，屈肘下沉再撑起。"
+    },
+    "calfRaises": {
+      "name": "提踵",
+      "how": "踮起脚尖，稍停，再慢慢放下。"
+    },
+    "stepUps": {
+      "name": "登阶",
+      "how": "踏上稳固的台阶或楼梯第一级，再下来。"
+    },
+    "plank": {
+      "name": "平板支撑",
+      "how": "前臂和脚尖撑地，身体保持一条直线。"
+    },
+    "sidePlank": {
+      "name": "侧平板支撑",
+      "how": "单侧前臂撑地，抬起髋部使身体挺直，保持住。"
+    },
+    "crunches": {
+      "name": "卷腹",
+      "how": "仰卧屈膝，卷起肩膀离开地面。"
+    },
+    "bicycleCrunches": {
+      "name": "仰卧蹬车",
+      "how": "双腿像蹬自行车一样交替，手肘靠向对侧膝盖。"
+    },
+    "legRaises": {
+      "name": "仰卧举腿",
+      "how": "仰卧，双腿伸直抬起，再慢慢放下。"
+    },
+    "superman": {
+      "name": "超人式",
+      "how": "俯卧，手臂和双腿稍微离地抬起。"
+    },
+    "deadBug": {
+      "name": "死虫式",
+      "how": "仰卧举臂，放下一侧手臂和对侧腿，再交换。"
+    },
+    "armCircles": {
+      "name": "手臂绕环",
+      "how": "双臂侧平举，画小圈，再换方向。"
+    },
+    "neckRolls": {
+      "name": "颈部绕环",
+      "how": "头部从一侧肩膀到另一侧轻柔地画半圆。"
+    },
+    "shoulderStretch": {
+      "name": "肩部拉伸",
+      "how": "一只手臂横过胸前，用另一只手拉住保持。"
+    },
+    "chestOpener": {
+      "name": "扩胸",
+      "how": "双手在背后交握，轻轻上抬，打开胸口。"
+    },
+    "sideBend": {
+      "name": "体侧屈",
+      "how": "一只手臂举过头顶，轻轻向另一侧弯。"
+    },
+    "torsoTwist": {
+      "name": "转体",
+      "how": "双脚站稳，上身左右轻轻转动。"
+    },
+    "catCow": {
+      "name": "猫牛式",
+      "how": "四肢着地，背部向上拱起，再向下塌。"
+    },
+    "childPose": {
+      "name": "婴儿式",
+      "how": "跪坐在脚跟上，双臂向前在地面伸展。"
+    },
+    "hamstringStretch": {
+      "name": "腘绳肌拉伸",
+      "how": "一脚脚跟前伸、腿伸直，从髋部向前俯身。"
+    },
+    "quadStretch": {
+      "name": "股四头肌拉伸",
+      "how": "站直，向后抓住一只脚拉向臀部，需要时扶墙。"
+    }
   }
 }

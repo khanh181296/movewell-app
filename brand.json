@@ -1,13 +1,14 @@
 {
-  "name": "Wellbits App",
-  "slug": "wellbits-app",
-  "scheme": "wellbits-app",
-  "package": "com.khanhduc.wellbitsapp",
-  "color": "#FF7E55",
-  "emoji": "✨",
-  "reminderTimes": ["09:00", "20:00"],
+  "name": "Movewell",
+  "slug": "movewell",
+  "scheme": "movewell",
+  "package": "com.khanhduc.movewell",
+  "color": "#2FA84F",
+  "emoji": "💪",
+  "reminderTimes": ["18:30"],
   "tabEmoji": {
-    "index": "🏠",
+    "index": "🏃",
+    "progress": "📈",
     "settings": "⚙️"
   }
 }
