@@ -8,6 +8,12 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
+## Các buổi tập của bạn
+
+Các buổi tập đã hoàn thành, bài tập tự tạo, mục tiêu mỗi tuần và cài đặt hướng dẫn chỉ lưu trên điện thoại của bạn. Chúng không bao giờ được gửi cho chúng tôi, nhà quảng cáo hay công cụ thống kê. Movewell không dùng camera, micro, vị trí, bộ đếm bước, hồ sơ sức khoẻ hay danh bạ.
+
+Giọng hướng dẫn đọc tên động tác bằng công cụ chuyển văn bản thành giọng nói có sẵn trên điện thoại. Ứng dụng ưu tiên giọng đọc đã cài trên máy, nên nội dung được đọc thường chỉ nằm trên thiết bị của bạn.
+
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã quảng cáo của thiết bị, vị trí gần đúng từ địa chỉ IP và cách bạn tương tác với quảng cáo.

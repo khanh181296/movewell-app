@@ -8,6 +8,12 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
+## Your workouts
+
+The workouts you finish, your own routines, your weekly goal and your coaching settings are stored only on your phone. They are never sent to us, to advertisers or to analytics. Movewell does not use the camera, microphone, location, step counter, health records or your contacts.
+
+The voice coach reads move names aloud with your phone's built-in text-to-speech. The app prefers voices stored on the phone, so the spoken text normally stays on your device.
+
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.

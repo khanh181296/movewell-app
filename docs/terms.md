@@ -12,6 +12,8 @@ By using {{APP}} you agree to these terms.
 
 Any health, nutrition or activity information in the app is general guidance, not medical advice. Talk to a doctor or other qualified professional before making changes to your diet, exercise or health routine, especially if you are pregnant, have a medical condition or are caring for a child.
 
+The workouts in Movewell are general bodyweight exercises for healthy adults, not a personal training or rehabilitation plan. Warm up, move at your own pace and stop straight away if you feel pain, dizziness, chest discomfort or shortness of breath. Check with a doctor before starting if you are pregnant, recovering from an injury or have a heart, joint, blood pressure or other health condition. Make sure the space around you is clear and that any chair, wall or step you use is stable. Children should exercise with an adult. You take part at your own risk and are responsible for choosing exercises that are safe for you.
+
 ## Content
 
 The app's text, designs, icons and sounds belong to Wellbits Studio or are used under their licenses (see Settings → Open-source licenses).
