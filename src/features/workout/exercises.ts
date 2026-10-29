@@ -43,7 +43,7 @@ export const EXERCISES = {
   armCircles: { emoji: '🔄', kind: 'stretch' },
   neckRolls: { emoji: '🙆', kind: 'stretch' },
   shoulderStretch: { emoji: '🤲', kind: 'stretch', sides: true },
-  chestOpener: { emoji: '🫶', kind: 'stretch' },
+  chestOpener: { emoji: '💗', kind: 'stretch' },
   sideBend: { emoji: '🌿', kind: 'stretch', sides: true },
   torsoTwist: { emoji: '🌀', kind: 'stretch' },
   catCow: { emoji: '🐈', kind: 'stretch' },
