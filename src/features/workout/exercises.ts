@@ -37,7 +37,7 @@ export const EXERCISES = {
   sidePlank: { emoji: '📐', kind: 'core', sides: true },
   crunches: { emoji: '🔥', kind: 'core' },
   bicycleCrunches: { emoji: '🚲', kind: 'core' },
-  legRaises: { emoji: '🦿', kind: 'core' },
+  legRaises: { emoji: '🦵', kind: 'core' },
   superman: { emoji: '🦸', kind: 'core' },
   deadBug: { emoji: '🪲', kind: 'core' },
   armCircles: { emoji: '🔄', kind: 'stretch' },
