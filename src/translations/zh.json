@@ -46,7 +46,8 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。",
+    "about": "关于"
   },
   "reminders": {
     "title": "该动一动了 💪",
@@ -568,5 +569,9 @@
       "name": "设计师",
       "hint": "创建自己的训练"
     }
+  },
+  "about": {
+    "version": "版本 {{version}}",
+    "madeBy": "Wellbits Studio 用 💛 打造"
   }
 }
